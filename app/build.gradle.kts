@@ -8,7 +8,7 @@ plugins {
 
 android {
     namespace = "com.pw999.lnxsense.android"
-    compileSdk = 38
+    compileSdk = 37.2
 
     defaultConfig {
         applicationId = "com.pw999.lnxsense.android"
